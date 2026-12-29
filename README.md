@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # jc2-degree107-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the exact arithmetic reduction from `JC_2(100)` to `JC_2(104)` and `JC_2(107)` in `arXiv:2612.42914` (Thuy Nguyen, *"From degree 104 to degree 107 in the two-dimensional complex Jacobian conjecture"*, December 26, 2026).
