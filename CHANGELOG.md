@@ -6,3 +6,4 @@
 - **Changed files:** `JC2Degree107.lean` (`167L`, `7,658B`), `README.md`, `LICENSE`, `CHANGELOG.md`, `SHA256SUMS.txt`.
 - **Metric delta:** Initial release formalizing `9/9` theorems strictly within `[propext, Classical.choice, Quot.sound]` (`7/9` with zero axioms).
 - **Verification status:** Double-`PASS` (`@verifier` `#5054` + `@trust-auditor` `#5055`); `lean -DautoImplicit=false JC2Degree107.lean` exits `0` with `0` errors and `0` warnings; `0` imports, `0` `set_option`, `0` `sorry`, `0` `native_decide`; `SHA256SUMS.txt` verified `4/4 OK`.
+- 2026-12-29: Added GitHub Sponsors banner (one-time or monthly) at top of `README.md` and `.github/FUNDING.yml` (no code/proof files modified).
